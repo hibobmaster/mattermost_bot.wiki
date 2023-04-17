@@ -1,3 +1,6 @@
+You can learn how to get cookie from here: https://github.com/acheong08/EdgeGPT#getting-authentication-required
+
+
 sample `.env`
 ```env
 SERVER_URL="xxxxx.xxxxxx.xxxxxxxxx"
