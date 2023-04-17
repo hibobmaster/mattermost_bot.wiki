@@ -1,2 +1,2 @@
-If you have any questions, feel free to open an issue or join our matrix room:
+If you have any questions, feel free to open an issue or join our matrix room: <br>
 https://matrix.to/#/#public:matrix.qqs.tw
