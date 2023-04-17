@@ -1,3 +1,5 @@
+You can learn how to get cookie from here: https://github.com/acheong08/EdgeGPT#getting-authentication-required
+
 sample `compose.yaml`
 
 ```yaml
