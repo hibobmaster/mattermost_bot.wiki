@@ -20,7 +20,7 @@ services:
     image: hibobmaster/node-chatgpt-api:latest
     container_name: node-chatgpt-api
     volumes:
-      - ./settings.js:/var/chatgpt-api/settings.js
+      - ./settings.js:/app/settings.js
     networks:
       - mattermost_network
 
