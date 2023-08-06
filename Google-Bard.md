@@ -1,4 +1,4 @@
-Almost unusable, see https://github.com/acheong08/Bard/issues/75
+**Almost unusable, see https://github.com/acheong08/Bard/issues/75**
 
 Get `__Secure-1PSID` cookie from https://bard.google.com/
 <br>
