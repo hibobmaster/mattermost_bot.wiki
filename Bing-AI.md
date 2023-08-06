@@ -1,4 +1,4 @@
-Almost unusable due to technical problem.
+**Almost unusable due to technical problem.**
 
 
 You can learn how to get cookie from here: https://github.com/acheong08/EdgeGPT#getting-authentication-required
