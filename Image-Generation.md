@@ -1,7 +1,7 @@
 Image Generation with [DALL·E](https://platform.openai.com/docs/api-reference/images/create) or [LocalAI](https://localai.io/features/image-generation/) or [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/API)
 
 sample `.env`
-```env
+```
 SERVER_URL="xxxxx.xxxxxx.xxxxxxxxx"
 EMAIL="xxxxxx"
 USERNAME="@chatgpt"
