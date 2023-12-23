@@ -21,6 +21,8 @@ Glossary<br>
 | reply_count | int, 1 |
 | temperature | float, 0.8 |
 | system_prompt | str, You are ChatGPT,  a large language model trained by OpenAI. Respond conversationally |
-| image_generation_endpoint | official DALL-E or self-host image generation endpoint |
-| image_generation_backend | openai or sdwui |
+| image_generation_endpoint | str, official DALL-E or self-host image generation endpoint |
+| image_generation_backend | str, openai or sdwui or localai |
+| image_generation_size | str, 512x512 by default |
+| image_format | str, jpeg or png, jpeg by default |
 | timeout | float, 120.0 |
