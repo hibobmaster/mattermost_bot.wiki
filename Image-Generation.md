@@ -18,6 +18,6 @@ sample `config.json`
     "username": "@chatgpt",
     "password": "xxxxxxx",
     "image_generation_endpoint": "http://localhost:8080/v1/images/generations",
-    "image_generation_backend": "localai",
+    "image_generation_backend": "localai"
 }
 ```
